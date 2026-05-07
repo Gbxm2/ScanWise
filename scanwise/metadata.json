@@ -1,0 +1,7 @@
+{
+  "name": "ScanWise",
+  "description": "Analise produtos por foto para encontrar os melhores preços, avaliações e tendências no mercado brasileiro.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
